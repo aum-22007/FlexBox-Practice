@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox Practice Website
+    </title>
+
+    <style>
+        body,
+        html {
+            padding: 0;
+            margin: 0;
+            height: 100%;
+        }
+
+        .container {
+            border: 1px solid rgb(0, 0, 2);
+            width: 60%;
+            height: 40%;
+            margin: 20px;
+            margin-left: 30px;
+            margin-right: 30px;
+            padding: 20px;
+            /* display: flex; */
+        }
+
+        h1 {
+            padding-left: 40px;
+        }
+
+        .content {
+            display: flex;
+        }
+
+        .div1 {
+            border: 1px solid white;
+            padding: 10px;
+            margin: 5px;
+            background-color: wheat;
+            max-width: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div2 {
+            border: 1px solid rgb(235, 234, 234);
+            padding: 10px;
+            margin: 5px;
+            background-color: #e48e8e;
+            display: flex;
+            max-width: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div3 {
+            border: 1px solid rgb(255, 255, 255);
+            padding: 10px;
+            margin: 5px;
+            background-color: #b7e2ff;
+            max-width: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div4 {
+            border: 1px solid rgb(255, 255, 255);
+            padding: 10px;
+            margin: 5px;
+            background-color: #a2f19b;
+            display: flex;
+            max-width: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div5 {
+            border: 1px solid rgb(255, 255, 255);
+            padding: 10px;
+            margin: 5px;
+            background-color: #eebca0;
+            display: flex;
+            max-width: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Flex Box Main properties</h1>
+    <!-- Property One -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Defalut Flex Property</h2>
+        </div>
+        <div class="content" style="display: flex;">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Two -->
+
+    <div class="container">
+        <div>
+            <h2 class="content1">Flex Direction</h2>
+        </div>
+        <div class="content" style="flex-direction: column;">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Three -->
+    <div class="container">
+        <div>
+            <h2 class="content1">WRAP</h2>
+        </div>
+        <div class="content" style="flex-wrap: wrap;">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Four -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Align Content</h2>
+        </div>
+        <div class="content" style="">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Five -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Order</h2>
+        </div>
+        <div class="content" >
+            <div class="div1" style="order: 5;">1</div>
+            <div class="div2" style="order: 4;">2</div>
+            <div class="div3" style="order: 3;">3</div>
+            <div class="div4" style="order: 2;">4</div>
+            <div class="div5" style="order: 1;">5</div>
+        </div>
+    </div>
+    <!-- Property Six -->
+    <div class="container">
+        <div>
+            <h2 class="content1">flex grow</h2>
+        </div>
+        <div class="content" style="display: flex;">
+            <div class="div1" style="flex-grow: 1;">1</div>
+            <div class="div2" style="flex-grow: 2;">2</div>
+            <div class="div3" style="flex-grow: 3;">3</div>
+            <div class="div4" style="flex-grow: 4;">4</div>
+            <div class="div5" style="flex-grow: 5;">5</div>
+        </div>
+    </div>
+    <!-- Property Seven -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Align Self</h2>
+        </div>
+        <div class="content" style="display: flex;">
+            <div class="div1" style="align-self: flex-end;">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Eight -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Defalut Flex Property</h2>
+        </div>
+        <div class="content">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+    <!-- Property Nine -->
+    <div class="container">
+        <div>
+            <h2 class="content1">Defalut Flex Property</h2>
+        </div>
+        <div class="content">
+            <div class="div1">1</div>
+            <div class="div2">2</div>
+            <div class="div3">3</div>
+            <div class="div4">4</div>
+            <div class="div5">5</div>
+        </div>
+    </div>
+</body>
+
+</html>
